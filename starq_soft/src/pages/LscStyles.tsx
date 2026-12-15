@@ -53,7 +53,7 @@ export const StoryContainer = styled.section`
 export const StoryTitle = styled.h2`
   font-size: clamp(1.6rem, 5vw, 3rem);
   font-weight: 700;
-  background: linear-gradient(135deg, #222222 0%, #8d6680 80%, #CC1075 100%);
+  background: linear-gradient(90deg, #222222 0%, #8d6680 80%, #CC1075 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -110,7 +110,7 @@ export const SectionSubtitle = styled.h2`
 
 export const StorySubtitle = styled.div`
   font-size: clamp(1.5rem, 4vw, 2.625rem);
-  color: #F89BB0;
+  color: #e61a63;
   margin: 80px 0 60px 0;
   text-align: center;
   font-weight: 400;
@@ -137,10 +137,10 @@ export const StoryDescription = styled.div`
   }
 
   strong {
-    color: #9b9ad2;
+    color: #e61a63;
     font-weight: 600;
     padding: 0.25em 0.5em;
-    background: #f7f1ff;
+    font-size: clamp(1.5rem, 1.25vw, 1.75rem);
   }
 
   span {

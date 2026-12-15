@@ -53,7 +53,7 @@ const characters: any[] = [
     sampleVoices: ["CV/hayashi-1.mp3", "CV/hayashi-2.mp3", "CV/hayashi-3.mp3"],
   },
   {
-    name: { japanese: ["原", "奈奈"], read: ["はら", "なな"], english: "Nana Hara" },
+    name: { japanese: ["原", "奈々"], read: ["はら", "な"], english: "Nana Hara" },
     image: "nana.png",
     age: "21",
     height: "160cm",
