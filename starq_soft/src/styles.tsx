@@ -255,6 +255,7 @@ export const ButtonGroup = styled.div`
   width: 100%;
   margin: 1.5rem auto 0;
   transform: translateY(10vh);
+  font-family: var(--site-serif-font);
 
   @media (max-width: 768px) {
     display: flex;
@@ -287,7 +288,7 @@ export const PrimaryButton = styled.a`
   border: none;
   outline: none;
   border-radius: 50px;
-  background: linear-gradient(135deg,  #0a1823 0%, #033e5a 15%, #007cb1 100%);
+  background: linear-gradient(135deg,  #df165d 0%, #ff5389 15%, #ff8aa6 100%);
   color: white;
   text-decoration: none;
 
@@ -332,22 +333,34 @@ export const SteamIcon = styled.img`
   vertical-align: middle;
 `;
 
-export const PreorderText = styled.div`
-  font-size: 5rem;
+const HeroText = styled.div`
   text-align: center;
   font-weight: 500;
   text-shadow: 
-    0 0 2px #ffffff, 
-    0 0 10px #0a1b29, 
-    0 0 8px #007cb1, 
-    0 0 5px #033e5a, 
-    0 0 3px #001e2c;
+    0 0 2px #e22d6d,
+    0 0 10px #e53a76,
+    0 0 8px #f74f8a,
+    0 0 5px #ff97b8,
+    0 0 3px #ff6299;
 
   @media (max-width: 768px) {
     font-size: clamp(1.5rem, 2vw, 2rem);
     letter-spacing: 0.08em;
     padding: 0 0.75rem;
   }
+`;
+
+export const PreorderText = styled(HeroText)`
+  font-size: 2.5rem;
+
+  @media (max-width: 768px) {
+    font-size: clamp(1.2rem, 1.6vw, 1.6rem);
+  }
+`;
+
+export const GameTitleText = styled(HeroText)`
+  color: #000;
+  font-size: 5rem;
 `;
 
 export const Main = styled.main`
@@ -374,6 +387,7 @@ export const SectionHeader = styled.h2`
   // border-bottom: 2px #ec799a dotted;
   align-items: baseline;
   margin: 1rem auto;
+  font-family: var(--site-serif-font);
 `;
 
 // Decorative sparkle rendered from public/twinkle.svg. Uses a CSS mask so
@@ -445,14 +459,14 @@ export const ProductBanner = styled.div<ProductBannerProps>`
   aspect-ratio: 21 / 9;
   position: relative;
   isolation: isolate;
+  font-family: var(--site-serif-font);
 
   background-image: ${({ $bgImage }) => $bgImage ? `url(${$bgImage})` : 'none'};
-  background-color: #f3f4f6;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 
-  border: 2px solid #e5e7eb;
+  border: 2px solid rgb(173, 174, 175);
   border-radius: 0.75rem;
 
   display: flex;
@@ -501,6 +515,7 @@ export const Footer = styled.footer`
   position: relative;
   width: 100vw;
   background: linear-gradient(180deg, #ffa8ba 0%, #f68da3 50%, #ef7790 100%);
+  font-family: var(--site-serif-font);
 
   &::before {
     content: "";
@@ -588,6 +603,7 @@ export const FormContainer = styled.form`
 export const Title = styled.h2`
   font-weight: 700;
   margin-bottom: 8px;
+  font-family: var(--site-serif-font);
 `;
 
 export const Subtitle = styled.p`

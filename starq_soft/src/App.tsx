@@ -5,7 +5,7 @@ import news from './news.json';
 import logoImage from './assets/StarQ_logo.png';
 import steamLogo from './assets/steam-logo.svg';
 import { trackSteamStoreClick } from './analytics';
-import { GlobalStyle, Nav, Logo, NavActions, GlobalContainer, Hero, HeroSlides, HeroSlide, HeroDots, HeroDot, HeroContent, ButtonGroup, PrimaryButton, PreorderText, Main, SectionHeader, Twinkle, NewsRow, TypeBadge, NewsDate, ProductHeaderArea, ProductGrid, ProductBanner, ProductBannerLink, Footer, FooterContent, AboutBox, SteamIcon, CheckboxContainer, FormContainer, Input, Row, SubmitButton, Subtitle, Textarea, Title, SocialLinks, SocialLink, ScrollableContainer, FooterTop, Copyright, StatusMessage } from './styles';
+import { GlobalStyle, Nav, Logo, NavActions, GlobalContainer, Hero, HeroSlides, HeroSlide, HeroDots, HeroDot, HeroContent, ButtonGroup, PrimaryButton, GameTitleText, PreorderText, Main, SectionHeader, Twinkle, NewsRow, TypeBadge, NewsDate, ProductHeaderArea, ProductGrid, ProductBanner, ProductBannerLink, Footer, FooterContent, AboutBox, SteamIcon, CheckboxContainer, FormContainer, Input, Row, SubmitButton, Subtitle, Textarea, Title, SocialLinks, SocialLink, ScrollableContainer, FooterTop, Copyright, StatusMessage } from './styles';
 import BackToTop from './components/BackToTop';
 import { socialLinks } from './components/footer/FooterConstants';
 import FallingStars from './components/FallingStars';
@@ -159,7 +159,7 @@ const App = () => {
           </HeroSlides>
           <HeroContent>
             <ButtonGroup>
-              <PreorderText>{t.hero.title}</PreorderText>
+              <GameTitleText>{t.hero.title}</GameTitleText>
               <PreorderText>{t.hero.subtitle}</PreorderText>
               <PrimaryButton
                 href="https://store.steampowered.com/app/4909210/_/"
@@ -353,7 +353,6 @@ const App = () => {
               <a href="#" key={index}>{link}</a>
             ))}
           </FooterLinks> */}
-          <p>{t.footer.followUs}</p>
           <SocialLinks>
             {socialLinks.map((social, index) => (
               <SocialLink key={index} href={social.href} target="_blank" aria-label={social.label}>
@@ -361,6 +360,7 @@ const App = () => {
               </SocialLink>
             ))}
           </SocialLinks>
+          <p>{t.footer.followUs}</p>
           <Copyright >
             {t.footer.copyright}
           </Copyright>

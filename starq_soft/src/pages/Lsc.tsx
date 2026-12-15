@@ -4,17 +4,17 @@ import styled, { keyframes } from 'styled-components';
 import { LoveCofounderCharacter } from './CharacterGallery';
 import { LoveCofounder } from './LoveCofounder';
 import { motion, useInView } from 'framer-motion';
-import CherryBlossomBackground from './CherryBlossomBackground';
 import TransparentBanner from './TransparentBanner';
 import { LscGlobalStyle, FirstWrapper, SectionSubtitle, StoryTitle, SecondWrapper, Note } from './LscStyles';
 import BackToTop from '../components/BackToTop';
-import { Logo } from '../styles';
+import { LangButtonContent, Logo } from '../styles';
 import { socialLinks } from '../components/footer/FooterConstants';
 import LangSelector from '../LangSelector';
 import { useLanguage } from '../LanguageContext';
 import { lscContent } from './lscContent';
 import { Link } from 'react-router-dom';
 import { useDismissOnOutsideClick } from '../useDismissOnOutsideClick';
+import CherryBlossomBackground from './CherryBlossomBackground';
 
 export const LscNav = styled.nav<{ $showBackground: boolean }>`
   display: flex;
@@ -65,7 +65,7 @@ const Ham = styled.div<{ $open?: boolean }>`
     width: 22px;
     height: 1.5px;
     border-radius: 1.5px;
-    background-color: ${({ $open }) => ($open ? '#CC1075' : '#2d2d2d')};
+    background-color: var(--nav-control-color);
     transition: transform .3s ease, opacity .3s ease;
   }
 
@@ -298,7 +298,7 @@ const PromotionCard = styled.div`
   align-items: center;
   width: 100%;
   box-sizing: border-box;
-  color: #404652;
+  color: #e21a5f;
 
   @media (min-width: 768px) { flex-direction: row; }
 
@@ -403,7 +403,7 @@ const PromotionCard = styled.div`
 
 const Footer = styled.footer`
   font-family: var(--site-serif-font);
-  background-color: #eaeaea;
+  background: linear-gradient(180deg, #ffffff 0%, #fffafc 80%, #ffebf4 100%);
   // background-image: repeating-linear-gradient(
   //   to right,
   //   #f3f3f3 0px,
@@ -469,12 +469,18 @@ const LangSwitcherContainer = styled.div`
   z-index: 50;
   width: 7rem;
 
+  ${LangButtonContent},
+  ${LangButtonContent}:hover {
+    color: var(--nav-control-color);
+  }
+
   @media (max-width: 480px) {
     width: 6rem;
   }
 `;
 
 const NavRight = styled.div`
+  --nav-control-color: #de185e;
   display: flex;
   align-items: center;
 `;
@@ -868,7 +874,7 @@ const Lsc = () => {
         ))}
       </SideNav>
 
-      <CherryBlossomBackground count={80} />
+      <CherryBlossomBackground count={80} fullscreen />
       <TransparentBanner
         images={[
           { src: `${import.meta.env.BASE_URL}${useStaticBanner ? 'haruka-header.png' : 'haruka.gif'}`, size: '85%', left: '12%', top: '15%', objectFit: 'contain' },

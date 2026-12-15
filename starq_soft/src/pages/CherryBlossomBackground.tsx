@@ -57,12 +57,9 @@ const sway = keyframes`
 `;
 
 
-const Container = styled.div`
-  position: fixed;
+const Container = styled.div<{ $fullscreen: boolean }>`
+  position: ${props => props.$fullscreen ? 'fixed' : 'absolute'};
   inset: 0;
-  width: 100vw;
-  height: 100vh;
-  height: 100dvh;
   overflow: hidden;
   z-index: -1;
   pointer-events: none;
@@ -70,7 +67,7 @@ const Container = styled.div`
   user-select: none;
   overscroll-behavior: none;
   contain: strict;
-  background: #fff;
+  background: transparent;
 `;
 
 const SakuraPetal = styled.img<PetalConfig>`
@@ -101,7 +98,10 @@ const SakuraPetal = styled.img<PetalConfig>`
 `;
 
 
-const CherryBlossomBackground: React.FC<{ count?: number }> = ({ count = 65 }) => {
+const CherryBlossomBackground: React.FC<{ count?: number; fullscreen?: boolean }> = ({
+  count = 65,
+  fullscreen = false,
+}) => {
   const petals = useMemo(() => {
     return Array.from({ length: count }).map((_, i) => {
       const timings = [
@@ -139,7 +139,7 @@ const CherryBlossomBackground: React.FC<{ count?: number }> = ({ count = 65 }) =
   }, [count]);
 
   return (
-    <Container>
+    <Container $fullscreen={fullscreen} aria-hidden="true">
       {petals.map((p) => (
         <SakuraPetal key={p.id} src={p.$image} {...p} draggable={false} />
       ))}

@@ -6,6 +6,7 @@ export const LscGlobalStyle = createGlobalStyle`
   }
 
   body, html {
+    background: #fff;
     margin: 0;
     padding: 0;
     width: 100%;
@@ -20,15 +21,19 @@ export const LscGlobalStyle = createGlobalStyle`
   }
 
   #root {
+    isolation: isolate;
     width: 100%;
     min-height: 100vh;
   }
 `;
 
 export const StoryContainer = styled.section`
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   border: 2px solid rgb(248, 248, 248);
   padding: 2rem 1rem;
-  background-color: #fff;
+  background: linear-gradient(180deg, #ffffff 0%, #fffafc 80%, #ffebf4 100%);
   backdrop-filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.1));
   -webkit-backdrop-filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.1));
   width: min(92%, 960px);
@@ -53,7 +58,7 @@ export const StoryContainer = styled.section`
 export const StoryTitle = styled.h2`
   font-size: clamp(1.6rem, 5vw, 3rem);
   font-weight: 700;
-  background: linear-gradient(90deg, #222222 0%, #8d6680 80%, #CC1075 100%);
+  background: linear-gradient(180deg, #222222 0%, #332c31 50%, #CC1075 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -166,8 +171,9 @@ export const GameDescription = styled.p`
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+  font-family: var(--site-serif-font);
   font-weight: 800;
-  background: linear-gradient(180deg, #0c2c47 0%, #033e5a 80%, #007cb1 100%);
+  background: linear-gradient(180deg, #222222 0%, #332c31 50%, #CC1075 100%);
   text-shadow: 0 0 5px rgba(94, 110, 132, 0.3);
   background-clip: text;
   -webkit-background-clip: text;
@@ -188,7 +194,7 @@ export const GameDescription = styled.p`
 export const Note = styled.p`
   font-size: 1rem;
   line-height: 1.6;
-  background: linear-gradient(135deg,  #ffd7e6 0%, #f99bb3 15%, #a3c1f3 100%);
+  background: linear-gradient(135deg,  #df165d 0%, #ff5389 15%, #ff8aa6 100%);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;

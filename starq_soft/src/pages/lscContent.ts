@@ -130,13 +130,13 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         { label: `企画／制作`, value: `StarQ Soft` },
         { label: `パブリッシャー`, value: `Pairaki Games` },
         { label: `シナリオ／キャラクターデザイン`, value: `星可` },
-        { label: `原画ＣＧ／SD／背景`, value: `眞海` },
-        { label: `主題歌`, value: `「Startup!★Start!!」by iason, Wedoso` },
-        { label: `音楽`, value: `iason, Wedoso` },
+        { label: `原画ＣＧ／背景`, value: `眞海` },
+        { label: `SDCG`, value: `小佟` },
+        { label: `主題歌／キャラクターソング`, value: `Wedoso` },
+        { label: `BGM／挿入歌`, value: `iason, Wedoso` },
         { label: `ムービー`, value: `星可` },
-        { label: `動効`, value: `幽浮小花` },
-        { label: `協力`, value: `終焉、 y3 ほか` },
-        { label: `特別協力`, value: `小笠原` },
+        { label: `モーションエフェクト`, value: `幽浮小花` },
+        { label: `協力`, value: `小海、Y3、終焉 ほか` },
       ],
     },
     product: {
@@ -347,13 +347,13 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         { label: `Planning / Production`, value: `StarQ Soft` },
         { label: `Publisher`, value: `Pairaki Games` },
         { label: `Scenario / Character Design`, value: `星可` },
-        { label: `Art CG / SD / Backgrounds`, value: `眞海` },
-        { label: `Theme Song`, value: `"Startup!★Start!!" by iason, Wedoso` },
-        { label: `Music`, value: `iason, Wedoso` },
+        { label: `CG Art / Backgrounds`, value: `眞海` },
+        { label: `SDCG`, value: `小佟` },
+        { label: `Theme Song / Character Songs`, value: `Wedoso` },
+        { label: `BGM / Insert Songs`, value: `iason, Wedoso` },
         { label: `Movie`, value: `星可` },
         { label: `Motion Effects`, value: `幽浮小花` },
-        { label: `Additional Support`, value: `終焉， y3 et al.` },
-        { label: `Special Thanks`, value: `小笠原` },
+        { label: `Additional Support`, value: `小海, Y3, 终焉 and others` },
       ],
     },
     product: {
@@ -564,13 +564,13 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         { label: `企划／制作`, value: `StarQ Soft` },
         { label: `发行`, value: `Pairaki Games` },
         { label: `剧本／角色设计`, value: `星可` },
-        { label: `原画CG／SD／背景`, value: `眞海` },
-        { label: `主题曲`, value: `「Startup!★Start!!」by iason, Wedoso` },
-        { label: `音乐`, value: `iason, Wedoso` },
+        { label: `原画CG／背景`, value: `眞海` },
+        { label: `SDCG`, value: `小佟` },
+        { label: `主题曲／角色曲`, value: `Wedoso` },
+        { label: `BGM／插入曲`, value: `iason, Wedoso` },
         { label: `影片`, value: `星可` },
         { label: `动效`, value: `幽浮小花` },
-        { label: `协力`, value: `终焉 等` },
-        { label: `特别鸣谢`, value: `小笠原` },
+        { label: `协力`, value: `小海、Y3、终焉 等` },
       ],
     },
     product: {
@@ -779,13 +779,13 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         { label: `企劃／製作`, value: `StarQ Soft` },
         { label: `發行`, value: `Pairaki Games` },
         { label: `劇本／角色設計`, value: `星可` },
-        { label: `原畫CG／SD／背景`, value: `眞海` },
-        { label: `主題曲`, value: `「Startup!★Start!!」by iason, Wedoso` },
-        { label: `音樂`, value: `iason, Wedoso` },
+        { label: `原畫CG／背景`, value: `眞海` },
+        { label: `SDCG`, value: `小佟` },
+        { label: `主題曲／角色曲`, value: `Wedoso` },
+        { label: `BGM／插入曲`, value: `iason, Wedoso` },
         { label: `影片`, value: `星可` },
         { label: `動效`, value: `幽浮小花` },
-        { label: `協力`, value: `終焉、 y3 等` },
-        { label: `特別鳴謝`, value: `小笠原` },
+        { label: `協力`, value: `小海、Y3、終焉 等` },
       ],
     },
     product: {
@@ -1045,15 +1045,19 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
           "value": "星可"
         },
         {
-          "label": "원화 CG／SD／배경",
+          "label": "원화 CG／배경",
           "value": "眞海"
         },
         {
-          "label": "주제가",
-          "value": "「Startup!★Start!!」by iason, Wedoso"
+          "label": "SDCG",
+          "value": "小佟"
         },
         {
-          "label": "음악",
+          "label": "주제가／캐릭터송",
+          "value": "Wedoso"
+        },
+        {
+          "label": "BGM／삽입곡",
           "value": "iason, Wedoso"
         },
         {
@@ -1066,11 +1070,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         },
         {
           "label": "협력",
-          "value": "终焉 외"
-        },
-        {
-          "label": "특별 감사",
-          "value": "小笠原"
+          "value": "小海, Y3, 终焉 외"
         }
       ]
     },
@@ -1409,15 +1409,19 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
           "value": "星可"
         },
         {
-          "label": "Arte CG／SD／Fondos",
+          "label": "Arte CG／Fondos",
           "value": "眞海"
         },
         {
-          "label": "Tema principal",
-          "value": "「Startup!★Start!!」by iason, Wedoso"
+          "label": "SDCG",
+          "value": "小佟"
         },
         {
-          "label": "Música",
+          "label": "Tema principal／Canciones de personajes",
+          "value": "Wedoso"
+        },
+        {
+          "label": "Música de fondo／Canciones insertadas",
           "value": "iason, Wedoso"
         },
         {
@@ -1430,11 +1434,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         },
         {
           "label": "Colaboración",
-          "value": "终焉 y otros"
-        },
-        {
-          "label": "Agradecimientos especiales",
-          "value": "小笠原"
+          "value": "小海, Y3, 终焉 y otros"
         }
       ]
     },
@@ -1773,15 +1773,19 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
           "value": "星可"
         },
         {
-          "label": "CG-арт／SD／Фоны",
+          "label": "CG-арт／Фоны",
           "value": "眞海"
         },
         {
-          "label": "Главная песня",
-          "value": "「Startup!★Start!!」by iason, Wedoso"
+          "label": "SDCG",
+          "value": "小佟"
         },
         {
-          "label": "Музыка",
+          "label": "Заглавная песня／Песни персонажей",
+          "value": "Wedoso"
+        },
+        {
+          "label": "Фоновая музыка／Вставные песни",
           "value": "iason, Wedoso"
         },
         {
@@ -1794,11 +1798,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         },
         {
           "label": "Сотрудничество",
-          "value": "终焉 и другие"
-        },
-        {
-          "label": "Особая благодарность",
-          "value": "小笠原"
+          "value": "小海, Y3, 终焉 и другие"
         }
       ]
     },
@@ -2137,15 +2137,19 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
           "value": "星可"
         },
         {
-          "label": "CG gốc／SD／Bối cảnh",
+          "label": "CG gốc／Bối cảnh",
           "value": "眞海"
         },
         {
-          "label": "Ca khúc chủ đề",
-          "value": "「Startup!★Start!!」by iason, Wedoso"
+          "label": "SDCG",
+          "value": "小佟"
         },
         {
-          "label": "Âm nhạc",
+          "label": "Ca khúc chủ đề／Ca khúc nhân vật",
+          "value": "Wedoso"
+        },
+        {
+          "label": "Nhạc nền／Ca khúc xen kẽ",
           "value": "iason, Wedoso"
         },
         {
@@ -2158,11 +2162,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         },
         {
           "label": "Hợp tác",
-          "value": "终焉 và những người khác"
-        },
-        {
-          "label": "Cảm ơn đặc biệt",
-          "value": "小笠原"
+          "value": "小海, Y3, 终焉 và những người khác"
         }
       ]
     },
@@ -2501,15 +2501,19 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
           "value": "星可"
         },
         {
-          "label": "Illustrations CG／SD／Décors",
+          "label": "Illustrations CG／Décors",
           "value": "眞海"
         },
         {
-          "label": "Chanson thème",
-          "value": "「Startup!★Start!!」by iason, Wedoso"
+          "label": "SDCG",
+          "value": "小佟"
         },
         {
-          "label": "Musique",
+          "label": "Chanson thème／Chansons des personnages",
+          "value": "Wedoso"
+        },
+        {
+          "label": "Musique de fond／Chansons intégrées",
           "value": "iason, Wedoso"
         },
         {
@@ -2522,11 +2526,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         },
         {
           "label": "Collaboration",
-          "value": "终焉 et autres"
-        },
-        {
-          "label": "Remerciements particuliers",
-          "value": "小笠原"
+          "value": "小海, Y3, 终焉 et autres"
         }
       ]
     },
@@ -2865,15 +2865,19 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
           "value": "星可"
         },
         {
-          "label": "Illustrazioni CG／SD／Sfondi",
+          "label": "Illustrazioni CG／Sfondi",
           "value": "眞海"
         },
         {
-          "label": "Sigla",
-          "value": "「Startup!★Start!!」by iason, Wedoso"
+          "label": "SDCG",
+          "value": "小佟"
         },
         {
-          "label": "Musica",
+          "label": "Sigla／Canzoni dei personaggi",
+          "value": "Wedoso"
+        },
+        {
+          "label": "Musica di sottofondo／Brani inseriti",
           "value": "iason, Wedoso"
         },
         {
@@ -2886,11 +2890,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         },
         {
           "label": "Collaborazione",
-          "value": "终焉 e altri"
-        },
-        {
-          "label": "Ringraziamenti speciali",
-          "value": "小笠原"
+          "value": "小海, Y3, 终焉 e altri"
         }
       ]
     },
@@ -3229,15 +3229,19 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
           "value": "星可"
         },
         {
-          "label": "CG-Art／SD／Hintergründe",
+          "label": "CG-Art／Hintergründe",
           "value": "眞海"
         },
         {
-          "label": "Titelsong",
-          "value": "「Startup!★Start!!」by iason, Wedoso"
+          "label": "SDCG",
+          "value": "小佟"
         },
         {
-          "label": "Musik",
+          "label": "Titelsong／Charaktersongs",
+          "value": "Wedoso"
+        },
+        {
+          "label": "Hintergrundmusik／Einlagesongs",
           "value": "iason, Wedoso"
         },
         {
@@ -3250,11 +3254,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         },
         {
           "label": "Mitwirkung",
-          "value": "终焉 u. a."
-        },
-        {
-          "label": "Besonderer Dank",
-          "value": "小笠原"
+          "value": "小海, Y3, 终焉 u. a."
         }
       ]
     },
@@ -3593,15 +3593,19 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
           "value": "星可"
         },
         {
-          "label": "ภาพ CG／SD／ฉากหลัง",
+          "label": "ภาพ CG／ฉากหลัง",
           "value": "眞海"
         },
         {
-          "label": "เพลงธีม",
-          "value": "「Startup!★Start!!」by iason, Wedoso"
+          "label": "SDCG",
+          "value": "小佟"
         },
         {
-          "label": "ดนตรี",
+          "label": "เพลงธีม／เพลงประจำตัวละคร",
+          "value": "Wedoso"
+        },
+        {
+          "label": "ดนตรีประกอบ／เพลงแทรก",
           "value": "iason, Wedoso"
         },
         {
@@ -3614,11 +3618,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         },
         {
           "label": "ความร่วมมือ",
-          "value": "终焉 และคณะ"
-        },
-        {
-          "label": "ขอขอบคุณเป็นพิเศษ",
-          "value": "小笠原"
+          "value": "小海, Y3, 终焉 และคณะ"
         }
       ]
     },
@@ -3957,15 +3957,19 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
           "value": "星可"
         },
         {
-          "label": "Seni CG／SD／Latar",
+          "label": "Seni CG／Latar",
           "value": "眞海"
         },
         {
-          "label": "Lagu Tema",
-          "value": "「Startup!★Start!!」by iason, Wedoso"
+          "label": "SDCG",
+          "value": "小佟"
         },
         {
-          "label": "Muzik",
+          "label": "Lagu Tema／Lagu Watak",
+          "value": "Wedoso"
+        },
+        {
+          "label": "Muzik Latar／Lagu Sisipan",
           "value": "iason, Wedoso"
         },
         {
@@ -3978,11 +3982,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         },
         {
           "label": "Kerjasama",
-          "value": "终焉 dan lain-lain"
-        },
-        {
-          "label": "Penghargaan Khas",
-          "value": "小笠原"
+          "value": "小海, Y3, 终焉 dan lain-lain"
         }
       ]
     },

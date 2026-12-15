@@ -7,6 +7,7 @@ import { SteamIcon } from "../styles";
 import { StoryContainer, StoryTitle, StorySubtitle, StoryDescription, GameDescription } from "./LscStyles";
 import { useLanguage } from "../LanguageContext";
 import { lscContent, type StorySegment } from "./lscContent";
+import CherryBlossomBackground from "./CherryBlossomBackground";
 
 // Render an inline story run, turning "\n" into <br/> and applying emphasis.
 const renderStoryText = (text: string) =>
@@ -49,7 +50,7 @@ const Button = styled(motion.a)`
   border: none;
   outline: none;
   border-radius: 50px;
-  background: linear-gradient(135deg,  #0a1823 0%, #033e5a 15%, #007cb1 100%);
+  background: linear-gradient(135deg,  #df165d 0%, #ff5389 15%, #ff8aa6 100%);
   color: white;
   text-decoration: none;
 
@@ -113,7 +114,7 @@ const HeroLogo = styled(motion.img)`
 const HeroDescription = styled(motion.div)`
   font-family: var(--site-serif-font);
   font-size: 1.25rem;
-  color: hsl(215.4 16.3% 46.9%);
+  color: #0a0a0d;
   margin: 5rem auto;
   max-width: 600px;
 
@@ -335,6 +336,7 @@ export const LoveCofounder: React.FC = () => {
 
       <Section>
         <StoryContainer>
+          <CherryBlossomBackground count={80} />
           <motion.div
             variants={staggerContainer}
             initial="initial"

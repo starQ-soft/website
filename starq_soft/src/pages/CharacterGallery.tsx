@@ -419,7 +419,7 @@ const VoiceButton = styled.div`
   display: inline-grid;
   width: 30px;
   height: 30px;
-  background: linear-gradient(135deg, #F89BB0 0%, #e07db2 99%, #a896af 100%);
+  background: linear-gradient(135deg,  #df165d 0%, #ff5389 15%, #ff8aa6 100%);
   border: none;
   border-radius: 50%;
   place-items: center;
@@ -481,7 +481,7 @@ const Value = styled.div`
 `;
 
 const QuoteText = styled.div`
-    background: linear-gradient(135deg,  #e0a1b8 0%, #eb6385 15%, #b7a3f3 100%);
+    background: linear-gradient(135deg,  #df165d 0%, #ff5389 15%, #ff8aa6 100%);
     background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -502,19 +502,19 @@ const QuoteText = styled.div`
 const MotionQuoteText = motion.create(QuoteText);
 
 const QuoteMarkLeft = styled.p`
-    color: #f99bb3;
+    color: #ff679c;
     text-align: left;
     margin: 0;
     font-size: 2rem;
-    filter: drop-shadow(0 1px 1px rgba(183, 163, 243, 0.5));
+    filter: drop-shadow(0 1px 1px rgba(255, 173, 185, 0.5));
 `;
 
 const QuoteMarkRight = styled.p`
-    color: #b7a3f3;
+    color: #fc5c94;
     text-align: right;
     margin: 0;
     font-size: 2rem;
-    filter: drop-shadow(0 1px 1px rgba(183, 163, 243, 0.5));
+    filter: drop-shadow(0 1px 1px rgba(255, 117, 165, 0.5));
 `;
 
 const Likes = styled.div`
@@ -528,7 +528,7 @@ const LikesList = styled.div`
 `;
 
 const LikeItem = styled.span`
-  background: linear-gradient(135deg, #ffadd1 0%, #e07db2 99%, #a896af 100%);
+  background: linear-gradient(135deg,  #df165d 0%, #ff5389 15%, #ff8aa6 100%);
   color: white;
   padding: 0.25rem 0.5rem;
   border-radius: 0.5rem;
