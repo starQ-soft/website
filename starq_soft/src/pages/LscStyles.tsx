@@ -5,7 +5,7 @@ export const LscGlobalStyle = createGlobalStyle`
     box-sizing: border-box;
   }
 
-  body, html {
+  body, :root {
     background: #fff;
     margin: 0;
     padding: 0;

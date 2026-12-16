@@ -166,9 +166,9 @@ const MobileMenuBackdrop = styled.button<{ $open?: boolean }>`
 `;
 
 const LscContainer = styled.div`
-  height: 100vh;
+  min-height: 100vh;
   font-family: var(--site-sans-font);
-  position: absolute;
+  position: relative;
   overflow-x: hidden;
   overflow-x: clip;
   width: 100%;
@@ -195,6 +195,9 @@ const ContentWrapper = styled.div`
   overflow-x: hidden;
 
   @media (max-width: 768px) {
+    /* Blur the mobile banner itself instead of compositing the entire page. */
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
     opacity: 1;
     animation: none;
   }

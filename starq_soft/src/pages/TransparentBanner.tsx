@@ -58,8 +58,9 @@ const MobileBackground = styled.img`
 
   @media (max-width: 768px) {
     display: block;
-    position: fixed;
+    position: absolute;
     inset: 0;
+    filter: blur(1px);
     width: 100vw;
     height: 100vh;
     height: 100dvh;
