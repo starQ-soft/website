@@ -136,7 +136,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         { label: `BGM／挿入歌`, value: `iason, Wedoso` },
         { label: `ムービー`, value: `星可` },
         { label: `モーションエフェクト`, value: `幽浮小花` },
-        { label: `協力`, value: `小海、Y3、終焉 ほか` },
+        { label: `協力`, value: `千野智乃、小海、Y3 ほか` },
       ],
     },
     product: {
@@ -353,7 +353,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         { label: `BGM / Insert Songs`, value: `iason, Wedoso` },
         { label: `Movie`, value: `星可` },
         { label: `Motion Effects`, value: `幽浮小花` },
-        { label: `Additional Support`, value: `小海, Y3, 终焉 and others` },
+        { label: `Additional Support`, value: `千野智乃, 小海, Y3 and others` },
       ],
     },
     product: {
@@ -570,7 +570,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         { label: `BGM／插入曲`, value: `iason, Wedoso` },
         { label: `影片`, value: `星可` },
         { label: `动效`, value: `幽浮小花` },
-        { label: `协力`, value: `小海、Y3、终焉 等` },
+        { label: `协力`, value: `千野智乃、小海、Y3 等` },
       ],
     },
     product: {
@@ -785,7 +785,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         { label: `BGM／插入曲`, value: `iason, Wedoso` },
         { label: `影片`, value: `星可` },
         { label: `動效`, value: `幽浮小花` },
-        { label: `協力`, value: `小海、Y3、終焉 等` },
+        { label: `協力`, value: `千野智乃、小海、Y3 等` },
       ],
     },
     product: {
@@ -1070,7 +1070,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         },
         {
           "label": "협력",
-          "value": "小海, Y3, 终焉 외"
+          "value": "千野智乃, 小海, Y3 외"
         }
       ]
     },
@@ -1434,7 +1434,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         },
         {
           "label": "Colaboración",
-          "value": "小海, Y3, 终焉 y otros"
+          "value": "千野智乃, 小海, Y3 y otros"
         }
       ]
     },
@@ -1798,7 +1798,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         },
         {
           "label": "Сотрудничество",
-          "value": "小海, Y3, 终焉 и другие"
+          "value": "千野智乃, 小海, Y3 и другие"
         }
       ]
     },
@@ -2162,7 +2162,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         },
         {
           "label": "Hợp tác",
-          "value": "小海, Y3, 终焉 và những người khác"
+          "value": "千野智乃, 小海, Y3 và những người khác"
         }
       ]
     },
@@ -2526,7 +2526,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         },
         {
           "label": "Collaboration",
-          "value": "小海, Y3, 终焉 et autres"
+          "value": "千野智乃, 小海, Y3 et autres"
         }
       ]
     },
@@ -2890,7 +2890,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         },
         {
           "label": "Collaborazione",
-          "value": "小海, Y3, 终焉 e altri"
+          "value": "千野智乃, 小海, Y3 e altri"
         }
       ]
     },
@@ -3254,7 +3254,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         },
         {
           "label": "Mitwirkung",
-          "value": "小海, Y3, 终焉 u. a."
+          "value": "千野智乃, 小海, Y3 u. a."
         }
       ]
     },
@@ -3618,7 +3618,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         },
         {
           "label": "ความร่วมมือ",
-          "value": "小海, Y3, 终焉 และคณะ"
+          "value": "千野智乃, 小海, Y3 และคณะ"
         }
       ]
     },
@@ -3982,7 +3982,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
         },
         {
           "label": "Kerjasama",
-          "value": "小海, Y3, 终焉 dan lain-lain"
+          "value": "千野智乃, 小海, Y3 dan lain-lain"
         }
       ]
     },
