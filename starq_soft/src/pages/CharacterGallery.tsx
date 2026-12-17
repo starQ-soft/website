@@ -53,7 +53,7 @@ const characters: any[] = [
     sampleVoices: ["CV/hayashi-1.mp3", "CV/hayashi-2.mp3", "CV/hayashi-3.mp3"],
   },
   {
-    name: { japanese: ["原", "奈々"], read: ["はら", "な"], english: "Nana Hara" },
+    name: { japanese: ["原", "奈々"], chinese: ["原", "奈奈"], read: ["はら", "なな"], english: "Nana Hara" },
     image: "nana.png",
     age: "21",
     height: "160cm",
@@ -150,6 +150,8 @@ export const LoveCofounderCharacter: React.FC = () => {
   }, []);
 
   const info = t.characters[selectedCharacter];
+  const name = characters[selectedCharacter].name;
+  const displayName = isChinese && name.chinese ? name.chinese : name.japanese;
 
   return (
     <GalleryContainer>
@@ -199,17 +201,17 @@ export const LoveCofounderCharacter: React.FC = () => {
           <CharacterHeader>
             <div>
               <CharacterNameLine $isJapanese={lang === 'ja-jp'}>
-              {characters[selectedCharacter].name.japanese.map((char: string, i: number) => (
+              {displayName.map((char: string, i: number) => (
                 <ruby key={i} style={{ marginBottom: "0.5rem" }}>
                   {['ja-jp', 'zh-cn', 'zh-tw'].includes(lang) && <JapaneseName>{char}</JapaneseName>}
                   {lang === "ja-jp" && (
-                    <rt>{characters[selectedCharacter].name.read[i] || ""}</rt>
+                    <rt>{name.read[i] || ""}</rt>
                   )}&nbsp;
                 </ruby>
               ))}
               {!['ja-jp', 'zh-cn', 'zh-tw'].includes(lang) && (
                 <EnglishName>
-                  {characters[selectedCharacter].name.english}
+                  {name.english}
                 </EnglishName>
               )}
               </CharacterNameLine>

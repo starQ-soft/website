@@ -229,7 +229,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
       {
         role: `UI/UXデザイナー（インターン）`,
         description: `茨木大学ビジュアルデザイン学科の2年生。生まれつき内気で、理由もなくすぐ顔を赤らめてしまう。控えめで普段は口数が少なく、豊かで繊細な内面を絵で表現することを好む。並外れた美的センスと画才の持ち主で、観察力が鋭く、色彩のコントロールに長け、美しさにこだわり細部まで気を配る。日常の小さな幸せを作品に織り込むのが得意で、デザインにおける才能と将来性はいつも周囲を驚かせる。`,
-        likes: [`美術展めぐり`, `手芸`, `屋外スケッチ`],
+        likes: [`美術展めぐり`, `ガチャガチャを回すこと`, `屋外スケッチ`],
         quotes: [
           `あ、あの……ここ、ちょっと変だと思うんです……直してもいいですか？`,
           `任せてください！わたし、必ず……最高の作品を作ってみせます！`,
@@ -242,7 +242,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
       {
         role: `ジュニアフロントエンドエンジニア`,
         description: `緩く巻いたサイドポニーが特徴の、目立たない女の子。いつも細いフレームの眼鏡をかけている。物静かで内向的、口数は少なく、少し人見知りもあるようだ。二流大学の出身であることに引け目を感じ、たいていの社交の場では居心地が悪い。仕事には極めて真面目で、文句一つ言わず黙々とこなす。細かい作業は丁寧だが、やや杓子定規なところも。コミュニケーションは苦手で、ひたすらコードを書くほうが性に合い、人より機械と向き合うほうが気楽だと思っている。`,
-        likes: [`手帳をつける`, `書店めぐり`, `ドラマ鑑賞`],
+        likes: [`ガーデニング`, `書店めぐり`, `お菓子作り`],
         quotes: [
           `あの……さっき頼まれたことは全部終わりました……ほかに手伝えることはありますか？`,
           `やっぱり……パソコンと向き合ってるほうが気楽……`,
@@ -268,7 +268,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
       {
         role: `プロダクトマネージャー`,
         description: `フランスの血を引くクオーターの美女。立ち居振る舞いは優雅で言葉遣いも穏やか、柔らかな声で、その場を和ませる。稀有な雰囲気を持ち、独自の理解と理想を抱いていて、今のビジネス環境ではやや理想主義に映る。ユーザー体験を何より重視し、数字の見栄えのために妥協することを嫌う。市場調査に惜しみなく時間をかけ、ユーザーが本当に必要とし愛する製品を作りたいと願っている。`,
-        likes: [`生け花`, `バレエ`, `コンサート鑑賞`],
+        likes: [`ピアノ`, `バレエ`, `クラシック音楽鑑賞`],
         quotes: [
           `わたしはただ、優しくて価値のあるものを作りたいだけなんです。`,
           `どんなに道が遠くても、方向さえ正しければ、いつかきっとたどり着けます。`,
@@ -294,7 +294,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
       {
         role: `ユニコーン企業の創業者兼CEO`,
         description: `AIスタートアップ「SYNTH♥」の創業者兼CEO。フォックスブス「30 Under 30」に選ばれた俊英で、スパムフォード大学でコンピュータサイエンスとMBAの二つの学位、さらに人工知能のPhDを取得。驚異的な実行力とビジネス洞察力を併せ持つ。幼い頃からプログラミングに親しみ、学生時代にはインディー開発者として各地のオープンソース系ギークコミュニティで活躍し、大きな影響力を築いた。三度の連続起業をいずれも成功させ、かつては著名テック企業CloseAIに在籍し、大規模マルチモーダル学習プロジェクトにも携わった。`,
-        likes: [`読書`, `財務分析`, `株式市場の研究`],
+        likes: [`囲碁`, `財務諸表の分析`, `株式市場の研究`],
         quotes: [
           `人間の感情とは本質的にパターンのカオスだ。だが、パターンはモデル化できる。`,
           `恋愛？あれは非効率で高コスト、高リスクで冗長性だらけのホルモンゲームだ。`,
@@ -443,7 +443,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
       {
         role: `UI/UX Designer (Intern)`,
         description: `A second-year visual design student at Ibaraki University. Somehow shy by nature and prone to blushing for no reason. She rarely says much, preferring to express her delicate inner feelings through arts. Gifted with an exceptional eye for aesthetics and a talent for drawing, she is sharply observant, masterful with color, devoted to beauty, and attentive to every detail. She is good at capturing the little joys of everyday life into her work, and her talent and potential in design never fail to impress people.`,
-        likes: [`Visiting art exhibits`, `Crafting`, `Outdoor sketching`],
+        likes: [`Visiting art exhibits`, `Capsule toy machines`, `Outdoor sketching`],
         quotes: [
           `I, um... I think... something's a little off here... Could I please fix it?`,
           `Leave it to me! I'll definitely... create the perfect piece!`,
@@ -456,7 +456,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
       {
         role: `Junior Front-end Engineer`,
         description: `A quiet girl with a slightly wavy side ponytail, always wearing thin-rimmed glasses. As an introvert, she doesn't talk much and seems to have mild social anxiety. Graduated from a second-tier university, she lacks confidence and feels awkward in most social settings. She is extremely conscientious about her work and used to quietly burying herself in code. Not very good at communication, she often finds it far more comfortable to deal with machines than people.`,
-        likes: [`Journaling`, `Browsing bookstores`, `Binge-watching dramas`],
+        likes: [`Gardening`, `Browsing bookstores`, `Baking`],
         quotes: [
           `Um... I've finished everything you asked for earlier... Is there anything else I can help with?`,
           `As I thought... dealing with computers is just so much easier...`,
@@ -482,7 +482,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
       {
         role: `Product Manager`,
         description: `A multiracial beauty who is one-quarter French. Graceful in manner and gentle in speech, her soft voice puts everyone at ease. Unlike typical product managers, Natsumi carries a rare air, with her own distinctive understanding and ideals that come across as a touch idealistic in today's business climate. Deeply committed to user experience, she refuses to compromise just to make the numbers look good, and willingly spends ample time on market research, hoping to build products that users genuinely need and love.`,
-        likes: [`Flower arranging`, `Ballet`, `Concerts`],
+        likes: [`Piano`, `Ballet`, `Listening to classical music`],
         quotes: [
           `I just want to make something gentle and worthwhile.`,
           `No matter how long the road, as long as the direction is right, we'll get there in the end.`,
@@ -508,7 +508,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
       {
         role: `Founder and CEO of a Unicorn Startup`,
         description: `Founder and CEO of the AI startup SYNTH♥, a Foxbes 30 Under 30 honoree with dual degrees in Computer Science and an MBA from Spamfold, plus a PhD in artificial intelligence. He boasts astonishing execution and business insight. Coding since childhood, he was active as an indie developer across major open-source geek communities back in his school days, building considerable influence. He has launched three successful startups in a row and once worked at the renowned tech company CloseAI, taking part in large-scale multimodal training projects.`,
-        likes: [`Reading`, `Analyzing financial reports`, `Studying the stock market`],
+        likes: [`Playing Go`, `Analyzing financial reports`, `Studying the stock market`],
         quotes: [
           `Human emotion is, at its core, a kind of pattern chaos—but patterns can be modeled.`,
           `Love? That's a low-efficiency, high-energy-cost, high-risk hormonal game riddled with redundancy.`,
@@ -661,7 +661,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
       {
         role: `UI/UX设计师（实习生）`,
         description: `茨木大学视觉设计系大二在校生，生性害羞，莫名地容易脸红。性格并不张扬，平时话不多，更喜欢用艺术表达内心丰富细腻的情感。拥有过人的审美直觉和绘画天赋，观察力敏锐，对色彩把控力极强，执着于美感，注重每一个细节。擅长把生活中的点滴美好都融入到创作中，在设计方面的天赋和潜力总是令人刮目相看。`,
-        likes: [`逛画展`, `做手工`, `户外写生`],
+        likes: [`看画展`, `抽扭蛋`, `户外写生`],
         quotes: [
           `我、我觉得……这里有点怪的……可以让我修改一下吗？`,
           `交给我吧！我一定会……创作出最完美的作品！`,
@@ -674,7 +674,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
       {
         role: `初级前端工程师`,
         description: `侧面扎着微卷单马尾的不起眼女生，总是戴着一副细框眼镜。安静内向，不爱说话，似乎有点轻微社恐，毕业于二流大学而不太自信，对大多数社交场合感到局促。对待工作极其认真，任劳任怨，做事细心但有些墨守成规。不太擅长沟通，习惯埋头默默写代码，认为还是跟机器打交道更轻松自在。`,
-        likes: [`记手账`, `逛书店`, `追电视剧`],
+        likes: [`园艺`, `逛书店`, `烘焙`],
         quotes: [
           `那个……之前交代的事情都做好了……还有什么需要帮忙的吗？`,
           `果然……还是跟电脑打交道比较轻松……`,
@@ -700,7 +700,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
       {
         role: `产品经理`,
         description: `拥有四分之一法国血统的混血美人，举止优雅，言辞温和，说话总是轻声细语让人如沐春风。有着与众不同的罕见气质，对事物有自己独特的理解和追求，在当今这种商业背景下显得有点理想主义。非常注重用户体验，不想为了数据美观而妥协，愿意花大量时间进行市场调研，希望打造用户真正需要且喜爱的产品。`,
-        likes: [`插花`, `芭蕾舞`, `听音乐会`],
+        likes: [`钢琴`, `芭蕾舞`, `听古典乐`],
         quotes: [
           `我只是想做一些温柔而有价值的东西。`,
           `不管路有多远，只要方向是对的，我们总能到达。`,
@@ -713,7 +713,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
       {
         role: `天使投资人`,
         description: `Woman Combination (WC) 投资基金创始人。在创投圈被尊称为「神之投资天使」，她出手的项目几乎都能获得超额回报，命中率高达90%。总是身穿紫色天鹅绒西装与包臀短裙，高跟鞋一踏地，气场瞬间两米八。精明干练，眼神锐利，对市场方向敏锐且有独到见解，投资判断极其精准，擅长用犀利的提问将创业者击溃。`,
-        likes: [`滑雪`, `红酒品鉴`, `古董收藏`],
+        likes: [`滑雪`, `红酒品鉴`, `珠宝收藏`],
         quotes: [
           `我投资的，不是你们现在的产品，而是你，和你的未来。`,
           `别用梦想打动我，用数据和执行力说话。`,
@@ -726,7 +726,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
       {
         role: `独角兽创业公司创始人兼CEO`,
         description: `AI创业公司「SYNTH♥」创始人兼CEO，狐布斯30 under 30精英，思班佛大学计算机科学和MBA双学位以及人工智能PhD，拥有惊人的执行力和商业洞见。从小接触编程，中学时代便以独立开发者的身份活跃在各大开源极客社区并积累了大量影响力，连续三次创业都颇有成绩，曾在知名科技公司CloseAI工作，参与过大型多模态训练项目。`,
-        likes: [`阅读`, `财报分析`, `股市研究`],
+        likes: [`围棋`, `财报分析`, `股市研究`],
         quotes: [
           `人类的情感，本质上是一种模式混沌，但模式是可以被建模的。`,
           `恋爱？那是一种低效率、高耗能、高风险且充满冗余的激素博弈。`,
@@ -876,7 +876,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
       {
         role: `UI/UX設計師（實習生）`,
         description: `茨木大學視覺設計系大二在校生，生性害羞，莫名地容易臉紅。性格並不張揚，平時話不多，更喜歡用圖像表達內心豐富細膩的情感。擁有過人的審美直覺和繪畫天賦，觀察力敏銳，對色彩把控力極強，執著於美感，注重每一個細節。擅長把生活中的點滴美好都融入到創作中，在設計方面的天賦和潛力總是令人刮目相看。`,
-        likes: [`逛畫展`, `做手工`, `戶外寫生`],
+        likes: [`逛畫展`, `轉扭蛋`, `戶外寫生`],
         quotes: [
           `我、我覺得……這裡有點怪的……可以讓我修改一下嗎？`,
           `交給我吧！我一定會……創作出最完美的作品！`,
@@ -889,7 +889,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
       {
         role: `初級前端工程師`,
         description: `側面紮著微捲單馬尾的不起眼女生，總是戴著一副細框眼鏡。安靜內向，不愛說話，似乎有點輕微社恐，因畢業於二流大學而不太自信，對大多數社交場合感到侷促。對待工作極其認真，任勞任怨，做事細心但有些墨守成規。不太擅長溝通，習慣埋頭默默寫程式，認為還是跟機器打交道更輕鬆自在。`,
-        likes: [`記手帳`, `逛書店`, `追電視劇`],
+        likes: [`園藝`, `逛書店`, `烘焙`],
         quotes: [
           `那個……之前交代的事情都做好了……還有什麼需要幫忙的嗎？`,
           `果然……還是跟電腦打交道比較輕鬆……`,
@@ -915,7 +915,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
       {
         role: `產品經理`,
         description: `擁有四分之一法國血統的混血美人，舉止優雅，言辭溫和，說話總是輕聲細語讓人如沐春風。有著與不一般的罕見氣質，有自己獨特的理解和追求，在當今這種商業背景下顯得有點理想主義。非常注重使用者體驗，不想為了數據美觀而妥協，願意花大量時間進行市場調研，希望打造使用者真正需要且喜愛的產品。`,
-        likes: [`插花`, `芭蕾舞`, `聽音樂會`],
+        likes: [`鋼琴`, `芭蕾舞`, `聽古典樂`],
         quotes: [
           `我只是想做一些溫柔而有價值的東西。`,
           `不管路有多遠，只要方向是對的，我們總能到達。`,
@@ -941,7 +941,7 @@ export const lscContent: Partial<Record<LanguageCode, LscContent>> = {
       {
         role: `獨角獸新創公司創辦人兼CEO`,
         description: `AI創業公司「SYNTH♥」創始人兼CEO，狐布斯30 under 30精英，思班佛大學電腦科學和MBA雙學位以及人工智慧PhD，擁有驚人的執行力和商業洞見。從小接觸程式設計，中學時代便以獨立開發者的身份活躍在各大開源極客社區並累積了大量影響力，連續三次創業都頗有成績，曾在知名科技公司CloseAI工作，參與過大型多模態訓練專案。`,
-        likes: [`閱讀`, `財報分析`, `股市研究`],
+        likes: [`圍棋`, `財報分析`, `股市研究`],
         quotes: [
           `人類的情感，本質上是一種模式混沌，但模式是可以被建模的。`,
           `戀愛？那是一種低效率、高耗能、高風險且充滿冗餘的激素博弈。`,
